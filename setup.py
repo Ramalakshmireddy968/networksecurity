@@ -28,5 +28,13 @@ def get_requirements()->List[str]:
         print("file is not found")
         
     return requirement_lst
-print(get_requirements())
+# print(get_requirements())
+
+setup(
+    name="Network Security",
+    version="0.0.1",author_email="ram@gmail.com",
+    author="ram",
+    packages=find_packages(),
+    install_requires=get_requirements()
+)
     
