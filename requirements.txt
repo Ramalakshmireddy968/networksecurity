@@ -9,5 +9,5 @@ flask
 # openpyxl
 pymongo
 certifi
-- e . ## it is nothing but refering to the setup.py
+# - e . ## it is nothing but refering to the setup.py
 #when we run the pip install -r requirements.txt the setup.py code also excuted
